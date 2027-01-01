@@ -1,0 +1,13 @@
+# Example only. Replace locally; never commit real values.
+JWT_SECRET=replace-with-a-long-random-secret
+SLIDER_SECRET=replace-with-a-different-long-random-secret
+TURNSTILE_SECRET_KEY=replace-with-turnstile-secret
+EMAIL_WORKER_TOKEN=replace-with-a-long-random-internal-token
+EMAIL_WORKER_URL=https://your-email-worker.example.workers.dev
+ADMIN_INITIAL_EMAIL=admin@example.com
+ADMIN_INITIAL_PASSWORD=replace-with-at-least-12-characters
+AI-API-KEY=replace-with-provider-key
+NVIDIA_API_KEY=replace-with-provider-key
+SENSENOVA_API_KEY=replace-with-provider-key
+RESEND_API_KEY=replace-with-provider-key
+MAILGO_SENDER=sender@example.com
