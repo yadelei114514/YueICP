@@ -263,7 +263,7 @@ async function seed(env) {
     ["inner_color", "#DBEAFE"]
   ];
   const year = (/* @__PURE__ */ new Date()).getFullYear();
-  defaults.push([`next_serial_${year}`, "2"]);
+  defaults.push([`next_serial_${year}`, "1"]);
   defaults.push(["api_rate_limit", "10"]);
   defaults.push(["csv_delimiter", ","]);
   defaults.push(["review_whitelist", ""]);
