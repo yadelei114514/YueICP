@@ -1,0 +1,19 @@
+name = "yueicp-app"
+main = "worker.js"
+compatibility_date = "2026-12-31"
+
+# Replace placeholders with IDs from your Cloudflare account.
+# Keep secrets out of this file; use: wrangler secret put NAME
+
+[[d1_databases]]
+binding = "DB"
+database_name = "yueicp-db"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+
+[[kv_namespaces]]
+binding = "RATE_LIMIT"
+id = "REPLACE_WITH_RATE_LIMIT_NAMESPACE_ID"
+
+[[kv_namespaces]]
+binding = "QUERY_CACHE"
+id = "REPLACE_WITH_QUERY_CACHE_NAMESPACE_ID"
